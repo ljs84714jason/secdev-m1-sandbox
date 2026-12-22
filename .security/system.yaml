@@ -1,0 +1,15 @@
+# 測試用的系統設定（system-profile/v1）
+schema: system-profile/v1
+name: secdev-m1-sandbox
+asset_tier: mid
+default_exposure: intranet
+core_processes:
+  - 訂單狀態
+data:
+  - name: 訂單資料
+    classification: confidential
+    code_refs: [src/server/dal/orders.ts]
+owners:
+  security_review: ["@ljs84714jason"]
+  risk_acceptance: ["@ljs84714jason"]
+answers: {}

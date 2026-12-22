@@ -1,0 +1,13 @@
+{
+  "name": "secdev-m1-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic project for testing the secdev platform. Not deployed.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
