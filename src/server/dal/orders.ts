@@ -29,3 +29,9 @@ export async function updateOrderStatus(id: string, status: Status): Promise<voi
   if (!canTransition(order.status, status)) throw new Error('status change is not allowed')
   order.status = status
 }
+
+export async function setNote(id: string, note: string): Promise<void> {
+  const order = (await getOrder(id)) as Order & { note?: string }
+  if (!order) throw new Error('not found')
+  order.note = note
+}

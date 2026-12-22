@@ -1,7 +1,7 @@
 # 測試用的系統設定（system-profile/v1）
 schema: system-profile/v1
 name: secdev-m1-sandbox
-asset_tier: mid
+asset_tier: entry
 default_exposure: intranet
 core_processes:
   - 訂單狀態
