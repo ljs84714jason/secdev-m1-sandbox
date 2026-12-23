@@ -1,0 +1,9 @@
+schema: disposition/v1
+items:
+  - finding: F-05f2658100e5
+    treatment: accept
+    reason: 強制更新僅供客服主管在系統異常時使用，下個版本改為審核流程
+    by: ljs84714jason
+    date: '2026-12-24'
+    approved_by: ljs84714jason
+    expires: '2026-12-20'
